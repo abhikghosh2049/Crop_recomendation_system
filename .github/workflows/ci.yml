@@ -1,0 +1,60 @@
+name: CI
+
+on:
+  push:
+    branches: [main, develop]
+  pull_request:
+    branches: [main]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.11"]
+
+    steps:
+      - name: Checkout code
+        uses: actions/checkout@v4
+
+      - name: Set up Python ${{ matrix.python-version }}
+        uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+          cache: pip
+
+      - name: Install dependencies
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+
+      - name: Download sample dataset
+        run: |
+          mkdir -p data
+          python - <<'EOF'
+          import pandas as pd, numpy as np, os
+          rng = np.random.default_rng(0)
+          crops = ["rice","maize","chickpea","kidneybeans","pigeonpeas","mothbeans",
+                   "mungbean","blackgram","lentil","pomegranate","banana","mango",
+                   "grapes","watermelon","muskmelon","apple","orange","papaya",
+                   "coconut","cotton","jute","coffee"]
+          n = 2200
+          df = pd.DataFrame({
+              "N":          rng.integers(0, 140, n),
+              "P":          rng.integers(5, 145, n),
+              "K":          rng.integers(5, 205, n),
+              "temperature":rng.uniform(8, 44, n),
+              "humidity":   rng.uniform(14, 100, n),
+              "ph":         rng.uniform(3.5, 10, n),
+              "rainfall":   rng.uniform(20, 300, n),
+              "label":      rng.choice(crops, n),
+          })
+          df.to_csv("data/Crop_recommendation.csv", index=False)
+          print("Dataset created:", df.shape)
+          EOF
+
+      - name: Train model
+        run: python -m training.train_model
+
+      - name: Run tests
+        run: pytest tests/ -v --tb=short

@@ -1,0 +1,56 @@
+SOIL AND FERTILIZER MANAGEMENT GUIDE
+=====================================
+
+## NITROGEN (N)
+Role: Promotes vegetative growth, chlorophyll formation, protein synthesis.
+Deficiency: Yellowing of lower/older leaves (chlorosis), stunted growth.
+Sources: Urea (46% N), Ammonium Sulphate (21% N), DAP (18% N).
+Application: Split doses - 50% basal, 25% at tillering, 25% at panicle initiation.
+Excess: Lodging, delayed maturity, increased pest susceptibility.
+
+## PHOSPHORUS (P)
+Role: Root development, energy transfer (ATP), flower and seed formation.
+Deficiency: Purple/reddish discoloration of leaves, poor root growth.
+Sources: Single Super Phosphate (16% P2O5), DAP (46% P2O5), Rock Phosphate.
+Application: Mostly as basal dose before sowing. Best absorbed at pH 6.0-7.0.
+
+## POTASSIUM (K)
+Role: Water regulation, disease resistance, enzyme activation, fruit quality.
+Deficiency: Scorching of leaf margins, weak stems, poor grain filling.
+Sources: Muriate of Potash (60% K2O), Sulphate of Potash (50% K2O).
+Application: 50% basal, 50% at flowering.
+
+## SOIL pH MANAGEMENT
+pH below 6.0 (acidic): Apply agricultural lime (CaCO3) at 2-4 tonnes/ha.
+pH above 8.0 (alkaline): Apply gypsum (CaSO4) or elemental sulphur.
+Optimal range for most crops: 6.0-7.5.
+Iron and Manganese more soluble in acidic soils - risk of toxicity below pH 5.5.
+
+## ORGANIC MATTER
+Farm Yard Manure (FYM): Apply 10-15 tonnes/ha before planting.
+Vermicompost: 2-4 tonnes/ha; improves soil structure and microbial activity.
+Green manuring: Dhaincha or Sunhemp; incorporate at 50% flowering stage.
+Benefits: Improves water holding capacity and microbial diversity.
+
+## MICRONUTRIENTS
+Zinc deficiency: Common in rice paddies. Apply ZnSO4 at 25 kg/ha.
+Boron deficiency: Affects cotton bolls and mustard. Apply Borax at 10-15 kg/ha.
+Iron chlorosis: Common in alkaline soils. Foliar spray FeSO4 0.5%.
+
+## IRRIGATION MANAGEMENT
+Drip irrigation: 30-50% water saving vs flood irrigation. Best for fruits and vegetables.
+Sprinkler: Suitable for wheat, groundnut, vegetables.
+Critical irrigation stages for rice: continuous flooding during vegetative stage.
+Critical irrigation stages for wheat: CRI, tillering, jointing, flowering, grain fill (6 irrigations).
+
+## INTEGRATED NUTRIENT MANAGEMENT (INM)
+Combine organic and inorganic fertilizers together.
+Use 50% recommended N through organic sources such as FYM or compost.
+Biofertilizers: Rhizobium for legumes, Azotobacter for cereals, PSB for phosphate solubilizing.
+Reduces fertilizer cost by 20-30% while maintaining yield levels.
+
+## SOIL TESTING
+Test soil every 2-3 years for NPK, pH, organic carbon, and micronutrients.
+Collect samples from 0-15 cm depth for kharif crops, 0-20 cm for rabi.
+Key parameters: pH, EC, organic carbon, N, P, K, Zn, Fe, Mn, Cu, B.
+Soil health card scheme provides free testing at government labs in India.

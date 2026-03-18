@@ -1,0 +1,70 @@
+CROP FARMING GUIDE — Agricultural Knowledge Base
+=================================================
+
+## RICE (Oryza sativa)
+Optimal Temperature: 20-35C | Rainfall: 150-300 mm/season | Soil pH: 5.5-7.0
+Nitrogen: 80-120 kg/ha | Phosphorus: 40-60 kg/ha | Potassium: 40-60 kg/ha
+Season: Kharif (June-November)
+Market: Staple food, consistently high demand. Export to Middle East, Africa, Bangladesh.
+Tips: Transplant 21-day-old seedlings. Maintain 5 cm standing water during tillering. Split nitrogen in 3 doses.
+
+## MAIZE (Zea mays)
+Optimal Temperature: 18-27C | Rainfall: 50-75 mm/month | Soil pH: 5.8-7.0
+Nitrogen: 120-150 kg/ha | Phosphorus: 60-80 kg/ha | Potassium: 40-60 kg/ha
+Season: Kharif and Rabi
+Market: High demand for poultry/livestock feed, starch, ethanol. Rising export potential SE Asia.
+Tips: Irrigate at knee-high, tasseling, and grain fill stages. Plant spacing 60x20 cm.
+
+## WHEAT (Triticum aestivum)
+Optimal Temperature: 15-25C | Rainfall: 75-100 mm during season | Soil pH: 6.0-7.5
+Nitrogen: 100-120 kg/ha | Phosphorus: 50-60 kg/ha | Potassium: 40 kg/ha
+Season: Rabi (October-March)
+Market: Second most important staple. Stable year-round demand. Good export value.
+Tips: Sow 100-125 kg seed/ha. 6 irrigation stages: CRI, tillering, jointing, flowering, grain fill, dough.
+
+## CHICKPEA (Cicer arietinum)
+Optimal Temperature: 18-29C | Rainfall: 60-90 mm | Soil pH: 6.0-8.0
+Nitrogen: 20-30 kg/ha | Phosphorus: 40-60 kg/ha | Potassium: 20-30 kg/ha
+Season: Rabi (October-March)
+Market: Growing demand domestically and for export to Middle East. High protein crop.
+Tips: Rhizobium seed inoculation reduces nitrogen requirement. Avoid waterlogging strictly.
+
+## LENTIL (Lens culinaris)
+Optimal Temperature: 18-30C | Rainfall: 25-50 mm/month | Soil pH: 6.0-8.0
+Nitrogen: 20 kg/ha | Phosphorus: 40-60 kg/ha | Potassium: 20 kg/ha
+Season: Rabi (October-March)
+Market: High protein demand. Export to Canada, Australia markets strong.
+Tips: Inoculate with Rhizobium. Good rotation crop after cereals. Avoid deep plowing.
+
+## COTTON (Gossypium hirsutum)
+Optimal Temperature: 21-37C | Rainfall: 50-100 mm/month | Soil pH: 5.8-8.0
+Nitrogen: 100-120 kg/ha | Phosphorus: 50 kg/ha | Potassium: 50 kg/ha
+Season: Kharif (April-November)
+Market: Global textile industry demand. Bt cotton dominates production.
+Tips: Bt cotton for bollworm resistance. Requires 180-200 frost-free days.
+
+## MANGO (Mangifera indica)
+Optimal Temperature: 24-30C | Rainfall: 75-375 mm | Soil pH: 5.5-7.5
+Season: Perennial; fruiting March-June
+Market: Alphonso, Kesar command premium prices. Strong export demand.
+Tips: Needs dry spell before flowering. Paclobutrazol for off-season bearing.
+
+## BANANA (Musa)
+Optimal Temperature: 20-35C | Rainfall: 100-200 mm/month | Soil pH: 5.5-7.0
+Season: Year-round in tropical climates
+Market: One of the most consumed fruits globally. Cavendish dominates export.
+Tips: Use tissue-culture plants for disease-free cultivation.
+
+## COFFEE (Coffea arabica / robusta)
+Optimal Temperature: 15-28C | Rainfall: 150-250 mm/month | Soil pH: 5.5-6.5
+Nitrogen: 150-200 kg/ha | Phosphorus: 15-30 kg/ha | Potassium: 150-200 kg/ha
+Season: Perennial; harvest October-February
+Market: Global premium commodity. Arabica fetches higher price. Rising specialty coffee demand.
+Tips: Shade-grown improves quality. Wet processing improves cup score.
+
+## SOYBEAN
+Optimal Temperature: 20-30C | Rainfall: 60-100 mm/month | Soil pH: 6.0-7.0
+Nitrogen: 20 kg/ha starter | Phosphorus: 60-80 kg/ha | Potassium: 40-60 kg/ha
+Season: Kharif (June-October)
+Market: India imports 70% of edible oil - high domestic oilseed demand. Rising ethanol use.
+Tips: Rhizobium inoculation essential. Avoid waterlogged or heavy clay soils.
